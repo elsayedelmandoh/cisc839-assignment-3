@@ -1,7 +1,5 @@
 # cisc839 assignment 3
 
-[![GitHub](https://img.shields.io/badge/GitHub-cisc839__assignment__3-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elsayedelmandoh/cisc839-assignment-3)
-
 <p align="center">
   <img src="docs/06-figs/03_clusters_pca.png" alt="cluster visualization" width="45%">
   &nbsp; &nbsp;
@@ -73,6 +71,4 @@ run notebooks in order:
 
 ## Author
 
-developed by
-
-* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+elsayed elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
