@@ -71,4 +71,4 @@ Run notebooks in order:
 
 ## Author
 
-Elsayed Elmandoh - AI Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
