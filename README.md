@@ -71,8 +71,8 @@ run notebooks in order:
 5. `05-task2.3-error-analysis.ipynb`
 6. `06-task3-genai-reflection.ipynb`
 
-## author
+## Author
 
-elsayed elmandoh - nlp engineer
+developed by
 
-* connect on linkedin and x [linktree](https://linktr.ee/elsayedelmandoh)
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
