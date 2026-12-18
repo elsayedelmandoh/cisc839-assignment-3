@@ -69,6 +69,10 @@ Run notebooks in order:
 5. `05-task2.3-error-analysis.ipynb`
 6. `06-task3-genai-reflection.ipynb`
 
+## Kaggle Notebook
+
+Kaggle notebook: https://www.kaggle.com/code/elsayedelmandoh/review-effort-clustering-and-classification - the K-Means effort profiles and the TF-IDF classifier, run end to end on Kaggle.
+
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
