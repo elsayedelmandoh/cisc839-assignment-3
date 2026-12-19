@@ -1,7 +1,5 @@
 # CISC839 Assignment 3
 
-Weights & Biases: [review-effort-clustering-and-classification](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-clustering-and-classification) - the logged run.
-
 <p align="center">
   <img src="docs/06-figs/03_clusters_pca.png" alt="Cluster visualization" width="45%">
   &nbsp; &nbsp;
@@ -30,6 +28,8 @@ Key results: K-means with k=4 achieves silhouette=0.395 and identifies four dist
 - **K-means clustering**: Justified choice over GMM and DBSCAN for zero-inflated data. Selection of k=4 balances silhouette score with domain interpretability.
 - **TF-IDF classification**: Text representation with bigrams, Logistic Regression with class_weight=balanced for handling 5-45% class imbalance.
 - **AI prompt documentation**: Excel file tracking all AI-assisted decisions with purpose, prompt, and evaluation.
+
+Weights & Biases: [review-effort-clustering-and-classification](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-clustering-and-classification) - the logged run.
 
 ## Setup
 
