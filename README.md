@@ -1,5 +1,7 @@
 # CISC839 Assignment 3
 
+Weights & Biases: [review-effort-clustering-and-classification](https://forge.coreweave.com/wandb/elsayedelmandoh7/review-effort-clustering-and-classification) - the logged run.
+
 <p align="center">
   <img src="docs/06-figs/03_clusters_pca.png" alt="Cluster visualization" width="45%">
   &nbsp; &nbsp;
